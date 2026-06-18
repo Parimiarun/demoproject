@@ -1,1 +1,3 @@
-echo "Welcome to sample project Arun"
+echo "Welcome to demo project Arun"
+
+echo "this is my first project"
